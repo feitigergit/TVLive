@@ -1,0 +1,5 @@
+<resources>
+    <color name="bg">#0e0e12</color>
+    <color name="focus">#ff4d4f</color>
+    <color name="text">#ffffff</color>
+</resources>

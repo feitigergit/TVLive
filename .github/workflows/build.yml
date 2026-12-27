@@ -1,4 +1,4 @@
-name: Build TVLive APK
+name: Build 秀创电视直播 APK
 
 on:
   push:
@@ -51,5 +51,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: TVLive-debug-apk
+          name: XiuchuangTVLive-debug-apk
           path: app/build/outputs/apk/debug/*.apk

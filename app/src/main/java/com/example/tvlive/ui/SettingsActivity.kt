@@ -5,6 +5,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import com.example.tvlive.R
 import com.example.tvlive.data.SourceRepository
 
 class SettingsActivity : AppCompatActivity() {

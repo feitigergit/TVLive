@@ -23,9 +23,14 @@
 本机环境无法直连编译 Android APK，提供两种获取方式：
 
 ### 方式一：GitHub Actions 云端编译（推荐，无需安装任何软件）
-1. 把本目录整个作为仓库推送到你的 GitHub（新建一个私有或公开仓库）。
-2. 进入仓库 → **Actions** → 选择 **Build TVLive APK** → **Run workflow**。
-3. 等待约 3–6 分钟，在运行结果页的 **Artifacts** 中下载 `TVLive-debug-apk`（内含 `app-debug.apk`）。
+1. 在 GitHub 新建一个**空仓库**（不要勾选 README / .gitignore）。
+2. 双击本目录的 `push-to-github.bat`，粘贴仓库地址 `https://github.com/用户名/仓库名.git` 回车；按提示登录 GitHub（或用 PAT 作密码）即可完成推送。
+   - 也可手动执行：
+     ```bash
+     git remote add origin https://github.com/用户名/仓库名.git
+     git push -u origin master
+     ```
+3. **推送后 Actions 会自动触发编译**，无需手动点 Run。进仓库 → **Actions → Build TVLive APK**，等约 3–6 分钟，在 **Artifacts** 中下载 `TVLive-debug-apk`（内含 `app-debug.apk`）。
 
 ### 方式二：Android Studio 本地编译
 1. 安装 [Android Studio](https://developer.android.com/studio)（自带 SDK）。
